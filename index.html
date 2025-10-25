@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Caroline Aurelia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-b from-purple-100 to-blue-100 font-sans text-gray-800">
+
+  <!-- NAVIGATION BAR -->
+  <nav class="bg-white/80 backdrop-blur-md fixed w-full z-10 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-purple-700">Caroline.</h1>
+
+      <!-- Tombol Menu -->
+      <button id="menu-btn" class="md:hidden text-purple-700 text-3xl focus:outline-none">
+      </button>
+
+      <!-- Menu Utama -->
+      <ul id="menu" class="hidden md:flex space-x-8 text-gray-700 font-medium">
+        <li><a href="#home" class="hover:text-purple-600">Beranda</a></li>
+        <li><a href="#about" class="hover:text-purple-600">Tentang</a></li>
+        <li><a href="#portfolio" class="hover:text-purple-600">Portofolio</a></li>
+        <li><a href="#contact" class="hover:text-purple-600">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="min-h-screen flex flex-col md:flex-row items-center justify-center text-center md:text-left px-8 pt-24 md:pt-32">
+    <div class="md:w-1/2">
+      <h2 class="text-4xl md:text-5xl font-bold text-purple-700">Hai, aku <span class="text-blue-600">Caroline Aurellia</span></h2>
+      <p class="mt-4 text-gray-700 text-lg">Mahasiswa Teknik Informatika UDINUS </p>
+      <a href="#portfolio" class="inline-block mt-6 bg-gradient-to-r from-purple-600 to-blue-500 text-white px-6 py-3 rounded-xl font-semibold shadow-md transition-transform duration-300 hover:scale-110">Lihat Karyaku</a>
+    </div>
+    <div class="md:w-1/2 mt-10 md:mt-0">
+      <img src="diri.jpeg" alt="Ilustrasi Caroline" class="w-64 mx-auto drop-shadow-lg hover:scale-105 transition-transform duration-300">
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="max-w-5xl mx-auto py-20 px-6 text-center">
+    <h3 class="text-3xl font-bold text-purple-700 mb-6">Tentang Saya</h3>
+    <p class="text-gray-700 leading-relaxed">Saya adalah mahasiswa Teknik Informatika semester 1 di Universitas Dian Nuswantoro (UDINUS).Saya pribadi yang suka belajar hal baru, terbuka pada tantangan, dan selalu ingin menjadi versi terbaik dari diri saya.Saya percaya setiap langkah kecil mampu membuka jalan besar.</p>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section id="portfolio" class="bg-purple-50 py-20 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-3xl font-bold text-purple-700 mb-10">Portofolio Saya</h3>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div class="bg-white p-5 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <img src="https://source.unsplash.com/400x250/?website,design" alt="Project 1" class="rounded-xl mb-4">
+          <h4 class="text-lg font-semibold text-purple-700">Website Portofolio</h4>
+          <p class="text-gray-600 text-sm mt-2">Desain portofolio pribadi dengan Tailwind CSS.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <img src="https://source.unsplash.com/400x250/?coding,html" alt="Project 2" class="rounded-xl mb-4">
+          <h4 class="text-lg font-semibold text-purple-700">Landing Page Produk</h4>
+          <p class="text-gray-600 text-sm mt-2">Halaman promosi dengan desain responsif.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <img src="https://source.unsplash.com/400x250/?app,ui" alt="Project 3" class="rounded-xl mb-4">
+          <h4 class="text-lg font-semibold text-purple-700">Desain UI Aplikasi</h4>
+          <p class="text-gray-600 text-sm mt-2">Mockup tampilan aplikasi mobile modern.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <img src="https://source.unsplash.com/400x250/?web,frontend" alt="Project 4" class="rounded-xl mb-4">
+          <h4 class="text-lg font-semibold text-purple-700">Website Edukasi</h4>
+          <p class="text-gray-600 text-sm mt-2">Platform pembelajaran berbasis web.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <img src="https://source.unsplash.com/400x250/?portfolio,developer" alt="Project 5" class="rounded-xl mb-4">
+          <h4 class="text-lg font-semibold text-purple-700">Personal Blog</h4>
+          <p class="text-gray-600 text-sm mt-2">Website artikel dan proyek pribadi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold text-purple-700 mb-6">Hubungi Saya</h3>
+      <p class="text-gray-600 mb-8">Punya proyek menarik atau ingin berkolaborasi? Kirim pesan lewat form di bawah!</p>
+
+      <form class="space-y-4 max-w-md mx-auto text-left">
+        <input type="text" placeholder="Nama" class="w-full border border-gray-300 rounded-xl p-3 focus:ring-2 focus:ring-purple-500 outline-none" required>
+        <input type="email" placeholder="Email" class="w-full border border-gray-300 rounded-xl p-3 focus:ring-2 focus:ring-purple-500 outline-none" required>
+        <textarea placeholder="Pesan" rows="4" class="w-full border border-gray-300 rounded-xl p-3 focus:ring-2 focus:ring-purple-500 outline-none" required></textarea>
+        <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-blue-500 text-white py-3 rounded-xl font-semibold hover:opacity-90 transition-all">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-purple-700 text-white text-center py-5 mt-10">
+    <p>&copy; 2025 Caroline Aurellia.</p>
+  </footer>
+
+  <!-- Panggil JS -->
+  <script src="script.js"></script>
+</body>
+</html>
